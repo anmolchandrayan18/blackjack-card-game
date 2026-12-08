@@ -1,0 +1,193 @@
+
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #071d17;
+    color: white;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    color: #f5d76e;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #c7dfd2;
+    font-size: 16px;
+}
+
+/* Main game table */
+.game-container {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 30px;
+    background: #087044;
+    border: 8px solid #6b3e1e;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Dealer and player sections */
+.dealer-section,
+.player-section {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.dealer-section h2,
+.player-section h2 {
+    font-size: 25px;
+    color: #f5d76e;
+    margin-bottom: 15px;
+}
+
+/* Playing cards area */
+.cards {
+    min-height: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 15px 0;
+}
+
+/* Individual playing card */
+.card {
+    width: 85px;
+    height: 120px;
+    background: white;
+    color: #222;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 8px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.card.red {
+    color: #d71920;
+}
+
+.card .card-bottom {
+    transform: rotate(180deg);
+}
+
+/* Score display */
+.score {
+    display: inline-block;
+    background: #064d30;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 17px;
+    margin-top: 10px;
+}
+
+/* Game result message */
+.game-message {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: #f5d76e;
+    margin: 25px 0;
+    min-height: 30px;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+button {
+    padding: 13px 28px;
+    border: none;
+    border-radius: 8px;
+    background: #f5d76e;
+    color: #17251d;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover:not(:disabled) {
+    background: #ffe89a;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #a9c7b8;
+    font-size: 14px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    .game-container {
+        margin: 10px;
+        padding: 15px;
+        border-width: 5px;
+    }
+
+    .card {
+        width: 65px;
+        height: 95px;
+        font-size: 20px;
+    }
+
+    button {
+        padding: 11px 18px;
+    }
+}
+
+/* Hidden dealer card */
+.card-back {
+    background: repeating-linear-gradient(
+        45deg,
+        #173d86,
+        #173d86 8px,
+        #254fa3 8px,
+        #254fa3 16px
+    );
+    color: white;
+    border: 3px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+}
+
+

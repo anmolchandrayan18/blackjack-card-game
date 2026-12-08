@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blackjack Card Game</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>♠ Blackjack ♥</h1>
+        <p>Play your cards wisely!</p>
+    </header>
+
+    <main class="game-container">
+
+        <!-- Dealer Section -->
+        <section class="dealer-section">
+            <h2>Dealer</h2>
+
+            <div id="dealer-cards" class="cards">
+                <!-- Dealer cards will be displayed here -->
+            </div>
+
+            <p class="score">
+                Dealer Score:
+                <span id="dealer-score">0</span>
+            </p>
+        </section>
+
+        <!-- Player Section -->
+        <section class="player-section">
+            <h2>Player</h2>
+
+            <div id="player-cards" class="cards">
+                <!-- Player cards will be displayed here -->
+            </div>
+
+            <p class="score">
+                Your Score:
+                <span id="player-score">0</span>
+            </p>
+        </section>
+
+        <!-- Game Message -->
+        <div class="game-message" id="game-message">
+            Click New Game to start!
+        </div>
+
+        <!-- Game Controls -->
+        <div class="buttons">
+            <button id="new-game-btn">New Game</button>
+            <button id="hit-btn" disabled>Hit</button>
+            <button id="stand-btn" disabled>Stand</button>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Developed by Anmol Chandrayan</p>
+        <p>IWT Innovative Assignment 2</p>
+    </footer>
+
+    <!-- Connect JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
